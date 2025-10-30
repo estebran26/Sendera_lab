@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Sendera Lab</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="HandheldFriendly" content="True"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<style>
+	body {
+		margin:0;
+		padding:0;
+	}
+	#map {
+		height: 100vh;
+		width: 100vw;
+	}
+</style>
+</head>
+<body>
+  <div id="map"></div>
+  <!-- opciones adicionales en el mapa -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script>	
+	  //Inicialización del mapa
+	  const map = L.map('map').setView([-33.45, -70.66], 14); // Vista inicial (Santiago de Chile)
+	  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+		attribution: '© OpenStreetMap contributors'
+	  }).addTo(map);
+	  
+	  //--funciones adicionales para el mapa
+  </script>
+  
+</body>
+</html>
